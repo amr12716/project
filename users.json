@@ -1,0 +1,10 @@
+{
+    "amr12@": {
+        "salt": "4a5ea705ddda1db0fadfa48c537abac2",
+        "hash": "7e73a2c9174f42db194334fc874dcdec4eb2d4596fbdd0c7dcf7c19c74d494e3"
+    },
+    "amr": {
+        "salt": "3ecc66e7b14a95eba49a0ef0664168b6",
+        "hash": "d4511a36e494be17df6225174068883721b8471c52e222e281382cb02d6c41d8"
+    }
+}
